@@ -1,0 +1,14 @@
+@import './prose.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: theme(colors.primary.600);
+}
+
+.skeleton {
+  @apply animate-pulse bg-gray-200 dark:bg-gray-800 rounded;
+}
+
+

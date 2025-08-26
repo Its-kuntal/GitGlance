@@ -1,0 +1,4 @@
+.prose { line-height: 1.7; }
+.prose h1,h2,h3 { margin-top: 1.2em; margin-bottom: .5em; }
+.prose p { margin: .5em 0; }
+.dark .prose { color: #e5e7eb; }
